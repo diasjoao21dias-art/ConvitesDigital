@@ -1,24 +1,18 @@
-CONVITE DIGITAL PREMIUM — OLIVIUM
+CONVITE DIGITAL EM FORMATO DE ÁLBUM — OLIVIUM
 
-Prévia demonstrativa: Isabela & Miguel
-Projeto estático pronto para hospedagem no Render (Static Site).
+Esta versão troca a navegação de site por um álbum de páginas com efeito de virar página.
+Inclui envelope animado, seis páginas, setas, navegação pelo teclado e gesto de deslizar no celular, contador, mapa e RSVP.
 
-COMO PUBLICAR
-1. Extraia o ZIP.
-2. Envie a pasta para um repositório GitHub.
-3. No Render, crie um Static Site conectado ao repositório.
-4. Build Command: (deixe vazio)
-5. Publish Directory: .
+PUBLICAR NO RENDER (Static Site)
+- Build Command: deixar vazio
+- Publish Directory: .
 
-PERSONALIZAÇÃO ANTES DE PUBLICAR
-- Troque Isabela & Miguel, data, horário, endereço e textos em index.html.
-- Altere a data do contador no JavaScript (const target).
-- Troque o número em whatsappNumber pelo WhatsApp com DDI e DDD, somente números.
-- Atualize o link do Google Maps.
-- Substitua as duas imagens de demonstração por fotos autorizadas do casal.
-- Para música, crie a pasta assets e coloque o arquivo mp3 com o nome musica.mp3.
-- Atualize título, descrição e metadados de compartilhamento no <head>.
+PERSONALIZAÇÃO OBRIGATÓRIA ANTES DE PUBLICAR PARA UM CASAL REAL
+- Alterar nomes, data, textos e endereço em index.html.
+- Atualizar a data na constante target.
+- Trocar o número 5500000000000 pelo WhatsApp real (DDI + DDD + número, somente dígitos).
+- Atualizar o link do mapa.
+- Substituir imagens por fotos autorizadas do casal.
+- Para música, criar a pasta assets e colocar musica.mp3 nela.
 
-IMPORTANTE
-Os dados do casal, local e data são fictícios para demonstração. O WhatsApp está propositalmente configurado como número de exemplo. Não publique para um evento real sem substituir esses dados.
-As imagens de demonstração são carregadas do Unsplash por URL e exigem internet.
+Nomes, data, endereço e telefone atuais são demonstrativos. As imagens e fontes externas dependem de internet.
