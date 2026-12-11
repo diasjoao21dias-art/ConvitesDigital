@@ -1,0 +1,24 @@
+CONVITE DIGITAL PREMIUM — OLIVIUM
+
+Prévia demonstrativa: Isabela & Miguel
+Projeto estático pronto para hospedagem no Render (Static Site).
+
+COMO PUBLICAR
+1. Extraia o ZIP.
+2. Envie a pasta para um repositório GitHub.
+3. No Render, crie um Static Site conectado ao repositório.
+4. Build Command: (deixe vazio)
+5. Publish Directory: .
+
+PERSONALIZAÇÃO ANTES DE PUBLICAR
+- Troque Isabela & Miguel, data, horário, endereço e textos em index.html.
+- Altere a data do contador no JavaScript (const target).
+- Troque o número em whatsappNumber pelo WhatsApp com DDI e DDD, somente números.
+- Atualize o link do Google Maps.
+- Substitua as duas imagens de demonstração por fotos autorizadas do casal.
+- Para música, crie a pasta assets e coloque o arquivo mp3 com o nome musica.mp3.
+- Atualize título, descrição e metadados de compartilhamento no <head>.
+
+IMPORTANTE
+Os dados do casal, local e data são fictícios para demonstração. O WhatsApp está propositalmente configurado como número de exemplo. Não publique para um evento real sem substituir esses dados.
+As imagens de demonstração são carregadas do Unsplash por URL e exigem internet.
